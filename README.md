@@ -32,6 +32,14 @@ I combine **2 years of heavy industrial EPC planning and execution** on a \$9B r
 
 ---
 
+### Milan Ventures & Initiatives
+Building practical, student-focused services in Milan:
+- 🌐 **[Websites Milano](https://websitesmilano.eu/it/)** — Student-run web design & digital workflows for local Milan businesses.
+- 🖨️ **[Print Milano](https://printmilano.shop/)** — On-demand digital printing with fast local delivery across Milan.
+- ✈️ **[Milan Arrival Assistance](https://milanassistance.it/)** — Arrival, housing transit, and first-day settlement support for international students and newcomers in Milan.
+
+---
+
 ### Tools & Credentials
 
 - **Energy & Engineering:** `Hypatia (Python)` · `Linear Programming` · `Thermoeconomic & Exergy Analysis` · `ANSYS Fluent` · `ANSA` · `SolidWorks` · `AutoCAD` · `Navisworks`
