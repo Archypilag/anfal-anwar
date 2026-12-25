@@ -2,7 +2,7 @@
 
 **MSc Energy Engineering @ Politecnico di Milano** *(Track: Energy for Development)*  
 **Ex-Senior Mechanical Engineer @ L&T Energy Hydrocarbon** *($9B HPCL Rajasthan Refinery EPC)*  
-📍 Milan, Italy · 📧 [anfalanwarofficial@gmail.com](mailto:anfalanwarofficial@gmail.com) · 🔗 [LinkedIn](https://www.linkedin.com/in/a-muhd-anfal)
+📍 Milan, Italy · 📧 [anfalanwarofficial@gmail.com](mailto:anfalanwarofficial@gmail.com) · 🔗 [LinkedIn](https://www.linkedin.com/in/a-muhd-anfal) · 📸 [Instagram (@archypilag)](https://www.instagram.com/archypilag/)
 
 ---
 
